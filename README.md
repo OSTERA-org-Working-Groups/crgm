@@ -1,15 +1,17 @@
-# [WG_NAME] ([WG_ACRONYM]) Working Group
+# Cyber Risk Governance Metrics (CRGM) Working Group
 
-This repository holds the work of the OSTERA [WG_NAME] Working Group.
+This repository holds the work of the OSTERA Cyber Risk Governance Metrics Working Group.
 
-* **Chair:** [WG_CHAIR]
-* **Charter:** [WG_CHARTER_URL]
-* **Website:** [https://wg.ostera.org/[WG_ID]/](https://wg.ostera.org/[WG_ID]/)
+* **Chair:** Charles Blauner
+* **Charter:** https://github.com/OSTERA-org-Working-Groups/crgm/blob/main/01-Governance/2026-05-07-wg-crgm-charter.pdf
+* **Website:** [https://wg.ostera.org/crgm/](https://wg.ostera.org/crgm/)
 * **Published documents:** [https://pub.ostera.org/](https://pub.ostera.org/)
 
 ## Purpose and Scope
 
-[WG_SCOPE]
+The purpose of this working group is to create a standard framework that can enable the C-suite and their board to be more effective and efficient in understanding the actual state of cybersecurity within their organization through appropriate metrics and the business implications thereof.
+
+This working group will focus on documenting the definitions for various classes of metrics as well as a base level inventory of enterprise Cyber Risk metrics, their corresponding implementation plans, and the levels of deployment that can be used to benchmark an organization and help an organization better understand and track the state of cybersecurity in their environment.
 
 ## Repository Layout
 

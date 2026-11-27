@@ -1,19 +1,21 @@
 ---
 layout: home
 title: Home
-hero_title: "[WG_NAME] ([WG_ACRONYM]) Working Group"
-hero_text: "[WG_SHORT_DESCRIPTION]"
+hero_title: "Cyber Risk Governance Metrics (CRGM) Working Group"
+hero_text: "The purpose of this working group is to standardize cyber risk governance metrics."
 hero_buttons:
   - label: Work Items
     url: /work-items/
   - label: Read the Charter
-    url: "[WG_CHARTER_URL]"
+    url: "https://github.com/OSTERA-org-Working-Groups/crgm/blob/main/01-Governance/2026-05-07-wg-crgm-charter.pdf"
     style: secondary
 ---
 
 ## Purpose and Scope
 
-[WG_SCOPE]
+The purpose of this working group is to create a standard framework that can enable the C-suite and their board to be more effective and efficient in understanding the actual state of cybersecurity within their organization through appropriate metrics and the business implications thereof.
+
+This working group will focus on documenting the definitions for various classes of metrics as well as a base level inventory of enterprise Cyber Risk metrics, their corresponding implementation plans, and the levels of deployment that can be used to benchmark an organization and help an organization better understand and track the state of cybersecurity in their environment.
 
 {% comment %}
   Goals and Outcomes (optional). To show this section on the home page,
